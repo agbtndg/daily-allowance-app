@@ -82,7 +82,7 @@ function applyDailyDrops(stored: BudgetState): BudgetState {
         id: `drop-${checkDate.getTime()}`,
         type: "daily-drop",
         amount: dailyAllowance,
-        label: `Daily Drop — ${checkDate.toLocaleDateString("en-PH", {
+        label: `Daily Drop - ${checkDate.toLocaleDateString("en-PH", {
           month: "short",
           day: "numeric",
         })}`,
@@ -162,7 +162,7 @@ export function useBudget(isLoggedIn: boolean) {
         id: `setup-${Date.now()}`,
         type: "setup",
         amount: dailyAllowance,
-        label: `Budget set — first daily drop (${now.toLocaleDateString("en-PH", {
+        label: `Budget set - first daily drop (${now.toLocaleDateString("en-PH", {
           month: "short",
           day: "numeric",
         })})`,
